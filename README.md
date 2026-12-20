@@ -26,3 +26,4 @@ Experimental composer and aspiring game sound designer.
 |---|---|
 | `projects/` | One mini-project per folder, each with a `project.yml`, README, screenshots and audio previews |
 | `log/hours.csv` | Study hours log, exported from the Game Audio Academy |
+| `Audio-Folders-Classification` | How I structure my audio SFX/AMB/Recordings |
